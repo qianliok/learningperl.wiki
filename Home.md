@@ -39,7 +39,7 @@ We will attempt to cover one chapter of the book a week, with a meeting at the e
 1. Ideally, don't push any more changes to your branch once you've created the pull request.
 
 ## Review Procedure
-We need to discuss how we review. I like ard group's reviewing by 2 peers:
+We need to discuss how we are going to review. I like ard group's reviewing by 2 peers:
 
 >Each person's work should be reviewed by 2 people, and each person should review 2 people's work every week, on >some kind of rotation. I.e. you should not be reviewing the same person's submissions every week.
 >
