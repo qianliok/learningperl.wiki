@@ -14,6 +14,6 @@ We will cover one chapter per week, with the solutions to the exercises pushed t
 
 | Name            | Username | Github ID         |
 | --------------- | -------- | ----------------- |
-| David Cox       | cox      | [codavex](https://github.com/codavex) |
+| David Cox       | dcox     | [codavex](https://github.com/codavex) |
 | Qian Li         | qli      | [qianliok](https://github.com/qianliok) |
 | Jonathan Peace  | jxp      | [JPeace2](https://github.com/JPeace2) |
