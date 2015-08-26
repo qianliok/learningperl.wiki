@@ -1,4 +1,4 @@
-### Reivew Schedule
+### Review Schedule
 
  | Chapter | Leader | qli | mdw | kds | sxg | dcox | dtj | rwd | jxp | 
  | ------- | :-----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
