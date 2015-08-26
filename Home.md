@@ -17,8 +17,12 @@ We will cover one chapter per week, with the solutions to the exercises pushed t
 | David Cox       | dcox     | [codavex](https://github.com/codavex) |
 | Qian Li         | qli      | [qianliok](https://github.com/qianliok) |
 | Jonathan Peace  | jxp      | [JPeace2](https://github.com/JPeace2) |
-
-
+| Daniel Jones    | dtj      | [thatguy59](https://github.com/thatguy59) |
+| Mark Wignall    | mdw      | [MarkWignall](https://github.com/MarkWignall) |
+| Kris Stewart    | kds      | [glaKris](https://github.com/glaKris) |
+| Sebin George    | sxg      | [sebing](https://github.com/sebing) |
+| Pratyusha Doddapaneni  | pxd      | [dpratyusha](https://github.com/dpratyusha) |
+| Rafael Doblas    | rwd      | [](https://github.com/) |
 
 ## Timetable
 
