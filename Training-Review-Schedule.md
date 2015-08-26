@@ -1,5 +1,7 @@
 ### Review Schedule
 
+This is draft review schedule, we still need to discuss about this. 
+
 | Chapter | Leader | qli | mdw | kds | sxg | dcox | dtj | rwd | jxp | 
 | ------- | :-----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | 2       | qli    | mdw | kds | sxg | dcox | dtj | rwd | jxp | qli |      
