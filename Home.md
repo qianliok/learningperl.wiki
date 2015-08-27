@@ -22,7 +22,7 @@ We will cover one chapter per week, with the solutions to the exercises pushed t
 | Kris Stewart    | kds      | [glaKris](https://github.com/glaKris) |
 | Sebin George    | sxg      | [sebing](https://github.com/sebing) |
 | Pratyusha Doddapaneni  | pxd      | [dpratyusha](https://github.com/dpratyusha) |
-| Rafael Doblas    | rwd      | [](https://github.com/) |
+| Rafael Doblas    | rwd      | [LordRafa](https://github.com/LordRafa) |
 
 ## Timetable
 
