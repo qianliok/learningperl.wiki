@@ -1,4 +1,6 @@
-### Review Schedule
+### ~~Review Schedule~~
+
+**Deprecated Review Schedule**
 
 This is draft review schedule, we still need to discuss about this. 
 
