@@ -33,6 +33,16 @@ We will attempt to cover one chapter of the book a week, with a meeting at the e
 1. **Thursday**: Attend a 1 hour meeting to have a light-hearted discussion about the week and any related topics.
 1. Repeat until the book is complete.
 
+## Meeting Lead
+
+Each week, we will have a meeting lead to run that week's review meeting, task includes:
+* Create the weekly review schedule page before 17:00 on Friday, so people know who they will review for the coming week.  
+* Ensure people submit their homework before Wednesday morning. 
+* Setup the laptop and run the review meeting. 
+* And more? :)
+
+Meeting lead is selected in turns, as **qli->mdw->kds->sxg->dcox->dtj->rwd->jxp->pxd**. If the meeting lead is not available for that week, the next people will act as the meeting lead in his/her turn. 
+
 ## Task Submission
 
 1. Clone the [learningperl](https://github.com/qianliok/learningperl) repository
@@ -43,8 +53,7 @@ We will attempt to cover one chapter of the book a week, with a meeting at the e
 1. Ideally, don't push any more changes to your branch once you've created the pull request.
 
 ## Review Procedure
-We need to discuss how we are going to review. I like ard group's reviewing by 2 peers:
 
->Each person's work should be reviewed by 2 people, and each person should review 2 people's work every week, on >some kind of rotation. I.e. you should not be reviewing the same person's submissions every week.
->
->To see whose work you will review, go to the relevant chapter's Wiki page and find your name in the first column >of the table.  Look to the right to see where the 2 "X" marks lie - those are your targets! 
+Each person's work should be reviewed by 2 people, and each person should review 2 people's work every week, on some kind of rotation. I.e. you should not be reviewing the same person's submissions every week.
+
+To see whose work you will review, go to the relevant chapter's Wiki page and find your name in the first column of the table.  Look to the right to see where the 2 "X" marks lie - those are your targets! 
