@@ -39,6 +39,7 @@ Each week, we will have a meeting lead to run that week's review meeting, task i
 * Create the weekly review schedule page before 17:00 on Friday, so people know who they will review for the coming week.  
 * Ensure people submit their homework before Wednesday morning. 
 * Setup the laptop and run the review meeting. 
+* Merge up all the pull request after the review meeting. 
 * And more? :)
 
 Meeting lead is selected in turns, as **qli->mdw->kds->sxg->dcox->dtj->rwd->jxp->pxd**. If the meeting lead is not available for that week, the next people will act as the meeting lead in his/her turn. 
