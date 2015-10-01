@@ -36,7 +36,7 @@ We will attempt to cover one chapter of the book a week, with a meeting at the e
 ## Meeting Lead
 
 Each week, we will have a meeting lead to run that week's review meeting, task includes:
-* Create the weekly review schedule page before 17:00 on Friday, so people know who they will review for the coming week.  
+* Create the weekly review schedule page before 17:00 on Friday, so people know who they will review for the coming week. *Note: we've now come full circle so it should be quite easy to find a page with the table you need already.*
 * Ensure people submit their homework before Wednesday morning. 
 * Setup the laptop and run the review meeting. 
 * Merge up all the pull request after the review meeting. 
