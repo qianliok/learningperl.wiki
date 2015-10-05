@@ -1,4 +1,4 @@
-### Chapter 6: In the World of Regular Expressions
+### Chapter 7: In the World of Regular Expressions
 
 Meeting Lead: dtj
 
