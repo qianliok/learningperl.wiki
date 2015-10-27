@@ -1,6 +1,6 @@
-### Chapter 8. Matching with Regular Expressions
+### Chapter 9: Processing Text with Regular Expressions
 
-Meeting Lead: rwd
+Meeting Lead: jxp
 
 | **Targets &rarr; <br/> &darr; Reviewers** | qli | mdw | kds | sxg | dcox | dtj | rwd | jxp | pxd |
 | ----------------------------------------- |:---:|:---:|:---:|:---:|:----:|:---:|:---:|:---:|:---:|
