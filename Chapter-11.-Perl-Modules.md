@@ -1,6 +1,6 @@
 ### Chapter 11. Perl Modules
 
-Meeting Lead: mdw
+Meeting Lead: qli
 
 | **Targets &rarr; <br/> &darr; Reviewers** | qli | mdw | kds | sxg | dcox | dtj | rwd | jxp | pxd |
 | ----------------------------------------- |:---:|:---:|:---:|:---:|:----:|:---:|:---:|:---:|:---:|
